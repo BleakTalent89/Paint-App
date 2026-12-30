@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { @apply bg-ink text-slate-200 antialiased; font-family: system-ui, -apple-system, sans-serif; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-purple-400; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-white/10 bg-card; }
+  .field { @apply w-full rounded-lg border border-white/15 bg-ink px-3 py-2.5 text-base text-slate-100 placeholder:text-slate-500 sm:text-sm; }
+  .label { @apply mb-1.5 block text-sm font-medium text-slate-300; }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-main { @apply btn bg-purple-600 text-white hover:bg-purple-500; }
+  .btn-soft { @apply btn border border-white/15 text-slate-200 hover:bg-white/5; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
